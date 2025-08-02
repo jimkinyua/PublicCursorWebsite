@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Cursor Kenya AI</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex size-full min-h-screen flex-col bg-[#1a1a1a] dark group/design-root overflow-x-hidden" style="font-family: Inter, 'Noto Sans', sans-serif">
+      <div class="layout-container flex h-full grow flex-col">
+        <!-- Header -->
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#363636] px-10 py-3">
+          <div class="flex items-center gap-4 text-white">
+            <div class="size-8">
+              <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                alt="Cursor Kenya AI Logo"
+                class="w-full h-full object-cover rounded-lg"
+              />
+            </div>
+            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Cursor Kenya AI</h2>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <div class="flex items-center gap-9">
+              <a class="text-white text-sm font-medium leading-normal hover:text-blue-400 transition-colors" href="index.html">Home</a>
+              <a class="text-white text-sm font-medium leading-normal hover:text-blue-400 transition-colors" href="about.html">About Us</a>
+              <a class="text-white text-sm font-medium leading-normal hover:text-blue-400 transition-colors" href="contact.html">Contact</a>
+            </div>
+            <div class="flex gap-2">
+              <button
+                id="contactJoinBtn"
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#141414] text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-[#2a2a2a] transition-colors relative overflow-hidden"
+              >
+                <span class="truncate relative z-10">Join Community</span>
+                <div id="contactRippleEffect" class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 opacity-0 scale-0 transition-all duration-500 rounded-lg"></div>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <!-- Contact Header -->
+            <section class="flex flex-wrap justify-between gap-3 p-4">
+              <div class="flex min-w-72 flex-col gap-3">
+                <p class="text-white tracking-light text-[32px] font-bold leading-tight">Contact Us</p>
+                <p class="text-[#adadad] text-sm font-normal leading-normal">
+                  We'd love to hear from you! Whether you have a question about our community, need support, or just want to say hello, please fill out the form below or use the contact information
+                  provided.
+                </p>
+              </div>
+            </section>
+
+            <!-- Contact Form and Info Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 px-4 py-6">
+              <!-- Contact Form -->
+              <section>
+                <h3 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4">Send us a Message</h3>
+
+                <form class="space-y-4">
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-white text-sm font-medium mb-2">Name</label>
+                      <input
+                        type="text"
+                        placeholder="Your Name"
+                        class="w-full px-4 py-3 bg-[#363636] text-white rounded-lg border border-[#4d4d4d] focus:border-blue-500 focus:outline-none transition-colors placeholder:text-[#adadad]"
+                      />
+                    </div>
+                    <div>
+                      <label class="block text-white text-sm font-medium mb-2">Email</label>
+                      <input
+                        type="email"
+                        placeholder="your.email@example.com"
+                        class="w-full px-4 py-3 bg-[#363636] text-white rounded-lg border border-[#4d4d4d] focus:border-blue-500 focus:outline-none transition-colors placeholder:text-[#adadad]"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-white text-sm font-medium mb-2">Subject</label>
+                    <input
+                      type="text"
+                      placeholder="What's this about?"
+                      class="w-full px-4 py-3 bg-[#363636] text-white rounded-lg border border-[#4d4d4d] focus:border-blue-500 focus:outline-none transition-colors placeholder:text-[#adadad]"
+                    />
+                  </div>
+
+                  <div>
+                    <label class="block text-white text-sm font-medium mb-2">Message</label>
+                    <textarea
+                      placeholder="Tell us more about your inquiry..."
+                      rows="6"
+                      class="w-full px-4 py-3 bg-[#363636] text-white rounded-lg border border-[#4d4d4d] focus:border-blue-500 focus:outline-none transition-colors placeholder:text-[#adadad] resize-none"
+                    ></textarea>
+                  </div>
+
+                  <div>
+                    <button type="submit" class="w-full px-6 py-3 bg-[#141414] text-white rounded-lg font-bold hover:bg-[#2a2a2a] transition-colors">Send Message</button>
+                  </div>
+                </form>
+              </section>
+
+              <!-- Contact Information -->
+              <section>
+                <h3 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4">Contact Information</h3>
+
+                <div class="space-y-6">
+                  <!-- Address -->
+                  <div class="flex items-start gap-4">
+                    <div class="text-blue-400 mt-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256">
+                        <path
+                          d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112C88.5,16,64,35.8,64,56V96H48a8,8,0,0,0,0,16H64v32H48a8,8,0,0,0,0,16H64v32a40,40,0,0,0,80,0V160h16a8,8,0,0,0,0-16H144V112h16a8,8,0,0,0,0-16H144V56C144,35.8,167.5,16,128,16Zm0,176a24,24,0,0,1-24-24V160H152v8A24,24,0,0,1,128,192Z"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="text-white text-base font-bold mb-1">Address</h4>
+                      <p class="text-[#adadad] text-sm">123 Innovation Drive<br />Nairobi, Kenya</p>
+                    </div>
+                  </div>
+
+                  <!-- Phone -->
+                  <div class="flex items-start gap-4">
+                    <div class="text-blue-400 mt-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256">
+                        <path
+                          d="M231.88,175.08A56.26,56.26,0,0,1,176,224C96.6,224,32,159.4,32,80A56.26,56.26,0,0,1,80.92,24.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.06A16,16,0,0,1,117.39,96c-.18.88-.95,4.59-1.05,5.19a16,16,0,0,0,10.29,20.19l26.49,9.74A16,16,0,0,0,160,136a16,16,0,0,0,14.62-9.51l.06-.18,21.12-47.15A16,16,0,0,1,207.39,64a16,16,0,0,1,13.51,7.59A56.26,56.26,0,0,1,231.88,175.08Z"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="text-white text-base font-bold mb-1">Phone</h4>
+                      <p class="text-[#adadad] text-sm">+254 712 345 678</p>
+                    </div>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="flex items-start gap-4">
+                    <div class="text-blue-400 mt-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256">
+                        <path
+                          d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="text-white text-base font-bold mb-1">Email</h4>
+                      <p class="text-[#adadad] text-sm">info@cursorai.co.ke</p>
+                    </div>
+                  </div>
+
+                  <!-- Office Hours -->
+                  <div class="flex items-start gap-4">
+                    <div class="text-blue-400 mt-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256">
+                        <path
+                          d="M128,56a72,72,0,1,0,72,72A72.08,72.08,0,0,0,128,56Zm0,128a56,56,0,1,1,56-56A56.06,56.06,0,0,1,128,184Zm48-56a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V88a8,8,0,0,1,16,0v32h32A8,8,0,0,1,176,128Z"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="text-white text-base font-bold mb-1">Office Hours</h4>
+                      <p class="text-[#adadad] text-sm">Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 10:00 AM - 2:00 PM</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Map Image -->
+                <div class="mt-8">
+                  <div
+                    class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-lg"
+                    style="
+                      background-image: url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');
+                    "
+                  ></div>
+                </div>
+              </section>
+            </div>
+
+            <!-- Additional Contact Options -->
+            <section class="px-4 py-8">
+              <h3 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-6">Additional Contact Options</h3>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Event Inquiries -->
+                <div class="flex flex-col gap-4 rounded-lg border border-[#4d4d4d] bg-neutral-800 p-6 hover:border-blue-500 transition-colors">
+                  <div class="text-blue-400">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,56a72,72,0,1,0,72,72A72.08,72.08,0,0,0,128,56Zm0,128a56,56,0,1,1,56-56A56.06,56.06,0,0,1,128,184Zm48-56a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V88a8,8,0,0,1,16,0v32h32A8,8,0,0,1,176,128Z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-white text-base font-bold mb-2">Event Inquiries</h4>
+                    <p class="text-[#adadad] text-sm mb-3">Questions about our meetups, workshops, or hackathons?</p>
+                    <a href="mailto:events@cursorai.co.ke" class="text-blue-400 text-sm hover:text-blue-300 transition-colors">events@cursorai.co.ke</a>
+                  </div>
+                </div>
+
+                <!-- Partnerships -->
+                <div class="flex flex-col gap-4 rounded-lg border border-[#4d4d4d] bg-neutral-800 p-6 hover:border-blue-500 transition-colors">
+                  <div class="text-blue-400">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm48-88a8,8,0,0,1-8,8H136v32a8,8,0,0,1-16,0V136H88a8,8,0,0,1,0-16h32V88a8,8,0,0,1,16,0v32h32A8,8,0,0,1,176,128Z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-white text-base font-bold mb-2">Partnerships</h4>
+                    <p class="text-[#adadad] text-sm mb-3">Interested in collaborating with our community?</p>
+                    <a href="mailto:partnerships@cursorai.co.ke" class="text-blue-400 text-sm hover:text-blue-300 transition-colors">partnerships@cursorai.co.ke</a>
+                  </div>
+                </div>
+
+                <!-- Join Community -->
+                <div class="flex flex-col gap-4 rounded-lg border border-[#4d4d4d] bg-neutral-800 p-6 hover:border-blue-500 transition-colors">
+                  <div class="text-blue-400">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm48-88a8,8,0,0,1-8,8H136v32a8,8,0,0,1-16,0V136H88a8,8,0,0,1,0-16h32V88a8,8,0,0,1,16,0v32h32A8,8,0,0,1,176,128Z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-white text-base font-bold mb-2">Join Community</h4>
+                    <p class="text-[#adadad] text-sm mb-3">Ready to become part of our developer community?</p>
+                    <a href="mailto:join@cursorai.co.ke" class="text-blue-400 text-sm hover:text-blue-300 transition-colors">join@cursorai.co.ke</a>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="flex justify-center">
+          <div class="flex max-w-[960px] flex-1 flex-col">
+            <footer class="flex flex-col gap-6 px-5 py-10 text-center @container">
+              <div class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                <a class="text-[#adadad] text-base font-normal leading-normal min-w-40 hover:text-white transition-colors" href="index.html">Home</a>
+                <a class="text-[#adadad] text-base font-normal leading-normal min-w-40 hover:text-white transition-colors" href="about.html">About</a>
+                <a class="text-[#adadad] text-base font-normal leading-normal min-w-40 hover:text-white transition-colors" href="contact.html">Contact</a>
+              </div>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="#" class="hover:text-white transition-colors">
+                  <div class="text-[#adadad]" data-icon="TwitterLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+                <a href="#" class="hover:text-white transition-colors">
+                  <div class="text-[#adadad]" data-icon="LinkedinLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+                <a href="#" class="hover:text-white transition-colors">
+                  <div class="text-[#adadad]" data-icon="GithubLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24V104a41.74,41.74,0,0,1,6.69-22.48A8,8,0,0,0,50.64,66.91,43.81,43.81,0,0,0,56,104a40,40,0,0,0,40,40H96a24,24,0,0,1,24,24v40a24,24,0,0,1-24,24H40a8,8,0,0,0,0,16H96a40,40,0,0,0,40-40V168a24,24,0,0,1,24-24h40a40,40,0,0,0,40-40V104A58.14,58.14,0,0,0,208.31,75.68ZM104,160a8,8,0,0,0-8-8H88a8,8,0,0,0,0,16h8A8,8,0,0,0,104,160Zm32,0a8,8,0,0,0-8-8H120a8,8,0,0,0,0,16h8A8,8,0,0,0,136,160Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <p class="text-[#adadad] text-base font-normal leading-normal">© 2024 Cursor Kenya AI. All rights reserved.</p>
+            </footer>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Floating Notification -->
+    <div
+      id="notification"
+      class="fixed top-4 right-4 bg-gradient-to-r from-green-500 to-blue-500 text-white px-6 py-3 rounded-lg shadow-lg transform translate-x-full transition-transform duration-500 z-50"
+    >
+      <div class="flex items-center gap-3">
+        <div class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+          <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+          </svg>
+        </div>
+        <span class="font-semibold">Welcome to Cursor Kenya AI!</span>
+      </div>
+    </div>
+
+    <!-- Particle Animation Container -->
+    <div id="particles" class="fixed inset-0 pointer-events-none z-40"></div>
+
+    <script>
+      // Animation function for ripple effect
+      function createRippleEffect(buttonId, rippleId) {
+        const button = document.getElementById(buttonId);
+        const ripple = document.getElementById(rippleId);
+
+        button.addEventListener("click", function (e) {
+          // Create ripple animation
+          ripple.style.opacity = "1";
+          ripple.style.scale = "1";
+
+          // Create particle explosion
+          createParticleExplosion(e.clientX, e.clientY);
+
+          // Show notification
+          showNotification();
+
+          // Reset ripple after animation
+          setTimeout(() => {
+            ripple.style.opacity = "0";
+            ripple.style.scale = "0";
+          }, 500);
+        });
+      }
+
+      // Particle explosion animation
+      function createParticleExplosion(x, y) {
+        const particlesContainer = document.getElementById("particles");
+
+        for (let i = 0; i < 15; i++) {
+          const particle = document.createElement("div");
+          particle.className = "absolute w-2 h-2 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full";
+          particle.style.left = x + "px";
+          particle.style.top = y + "px";
+
+          const angle = (Math.PI * 2 * i) / 15;
+          const velocity = 100 + Math.random() * 50;
+          const vx = Math.cos(angle) * velocity;
+          const vy = Math.sin(angle) * velocity;
+
+          particlesContainer.appendChild(particle);
+
+          // Animate particle
+          let opacity = 1;
+          let scale = 1;
+          const animate = () => {
+            opacity -= 0.02;
+            scale -= 0.01;
+
+            particle.style.transform = `translate(${vx * (1 - opacity)}px, ${vy * (1 - opacity)}px) scale(${scale})`;
+            particle.style.opacity = opacity;
+
+            if (opacity > 0) {
+              requestAnimationFrame(animate);
+            } else {
+              particle.remove();
+            }
+          };
+
+          requestAnimationFrame(animate);
+        }
+      }
+
+      // Show notification
+      function showNotification() {
+        const notification = document.getElementById("notification");
+        notification.style.transform = "translateX(0)";
+
+        setTimeout(() => {
+          notification.style.transform = "translateX(100%)";
+        }, 3000);
+      }
+
+      // Initialize animations when page loads
+      document.addEventListener("DOMContentLoaded", function () {
+        // Initialize all join community buttons
+        createRippleEffect("contactJoinBtn", "contactRippleEffect");
+
+        // Add hover effect for particles
+        document.addEventListener("mousemove", function (e) {
+          if (Math.random() < 0.1) {
+            // 10% chance to create trailing particles
+            const particle = document.createElement("div");
+            particle.className = "absolute w-1 h-1 bg-blue-400 rounded-full opacity-50";
+            particle.style.left = e.clientX + "px";
+            particle.style.top = e.clientY + "px";
+
+            document.getElementById("particles").appendChild(particle);
+
+            setTimeout(() => {
+              particle.remove();
+            }, 1000);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
